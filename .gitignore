@@ -1,0 +1,9 @@
+node_modules/
+dist/
+front/node_modules/
+front/.next/
+front/dist/
+.env
+front/.env
+*.log
+front.zip
