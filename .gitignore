@@ -7,3 +7,6 @@ front/dist/
 front/.env
 *.log
 front.zip
+
+# Local Netlify folder
+.netlify
